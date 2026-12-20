@@ -32,7 +32,15 @@ try {
   try {
     p.once("dialog", (d) => d.accept(test));
     await p.click("#new");
-    await p.waitForSelector("#metadata");
+    await p.waitForSelector("#fields input[data-field=title]");
+    await p.fill("#fields input[data-field=title]", "Temporary desk check");
+    await p.selectOption("#fields select[data-field=subject]", "Musicology");
+    await p.fill(
+      "#manuscript",
+      '## Check\n\n```abc\nX:1\nT:Preview only\nM:4/4\nK:C\nCDEF GABc|\n```\n\n```chart\n{"caption":"Preview","rows":[["A",2]]}\n```',
+    );
+    await p.waitForSelector("#preview .abc svg");
+    await p.waitForSelector("#preview meter");
     await p.fill("#manuscript", "## Private UI test\n\nLocal preview of $x^2$");
     await p.waitForSelector("#preview .katex");
     await p.click("#save");
@@ -43,6 +51,11 @@ try {
       fs.readFileSync(".private/drafts/" + test + "/body.md", "utf8"),
       "## Private UI test\n\nLocal preview of $x^2$",
     );
+    const a = JSON.parse(
+      fs.readFileSync(".private/drafts/" + test + "/article.json"),
+    );
+    assert.equal(a.title, "Temporary desk check");
+    assert.equal(a.subject, "Musicology");
     await p.setInputFiles("#upload", {
       name: "demo.csv",
       mimeType: "text/csv",

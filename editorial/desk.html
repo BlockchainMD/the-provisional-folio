@@ -71,6 +71,40 @@
           display: block;
         }
       }
+      #fields label {
+        margin: 12px 0;
+        display: block;
+        font: 14px var(--sans);
+      }
+      #fields input,
+      #fields textarea,
+      #fields select {
+        display: block;
+        width: 100%;
+        padding: 9px;
+        margin-top: 5px;
+        font: 16px var(--sans);
+      }
+      #fields input[type="checkbox"] {
+        display: inline-block;
+        width: auto;
+      }
+      #cols > div:last-child {
+        position: sticky;
+        top: 44px;
+        align-self: start;
+      }
+      #preview {
+        max-height: 78vh;
+      }
+      #fields details {
+        border-top: none;
+      }
+      @media (max-width: 800px) {
+        #cols > div:last-child {
+          position: static;
+        }
+      }
     </style>
     <script src="/abc.js" defer></script>
     <script src="/blocks.js" defer></script>
@@ -98,12 +132,17 @@
         <button id="publish">Publish edition</button>
         <div id="cols">
           <div>
-            <label
-              >Article metadata &amp; review<textarea
-                id="metadata"
-                spellcheck="false"
-              ></textarea></label
-            ><label>Markdown<textarea id="manuscript"></textarea></label
+            <div id="fields"></div>
+            <details>
+              <summary>Advanced JSON</summary>
+              <label
+                >Article metadata &amp; review<textarea
+                  id="metadata"
+                  spellcheck="false"
+                ></textarea>
+              </label>
+            </details>
+            <label>Markdown<textarea id="manuscript"></textarea></label
             ><label
               >Add media or data, up to 25 MB<input type="file" id="upload"
             /></label>

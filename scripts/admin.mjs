@@ -129,6 +129,9 @@ export async function start() {
           result = {
             drafts: names(".private/drafts"),
             editions: names("articles"),
+            subjects: site.subjects,
+            types: site.types,
+            statuses: site.statuses,
           };
           break;
         case "get":
