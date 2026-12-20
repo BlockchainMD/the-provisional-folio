@@ -1,0 +1,87 @@
+{
+  "slug": "chopin-repeat",
+  "version": 1,
+  "date": "2026-12-20",
+  "originalDate": "2026-12-20",
+  "title": "Do pianists repeat the change?",
+  "dek": "A bar in a Chopin mazurka gains emphasis in some recordings and loses it in others. What happens when the passage comes back?",
+  "claim": "In 30 of 37 recordings of Chopin’s Op. 17 No. 1, the second bar of a repeated passage changed emphasis in the same direction on both returns.",
+  "people": [
+    {
+      "name": "Jonathan S. Rouwhorst",
+      "role": "Project initiator and founding editor"
+    }
+  ],
+  "subject": "Musicology",
+  "type": "Research note",
+  "status": [
+    "Independently published",
+    "Exploratory",
+    "Internally reviewed by AI",
+    "Computationally reproduced"
+  ],
+  "cover": "/chopin.webp",
+  "alt": "A grand piano beside a lake, with music rising across a vermilion sun.",
+  "abstract": "We compare the change in relative beat loudness between successive statements of a passage with the change heard on its return. Among 678 work–recording entries across 18 mazurkas, pairing accuracy averaged 62.9% with equal weight per piece. The mean fell from 65.1% in development to 51.6% in three additional pieces. A localized association in Op. 17 No. 1 merits a fresh test.",
+  "questions": [
+    "Would the second bar of Op. 17 No. 1 show the same pattern in a new set of independently aligned recordings?",
+    "Can listeners hear the sign of the change at the measured amplitudes?"
+  ],
+  "concepts": [
+    "Musical repetition",
+    "Measurement and perception",
+    "Beat loudness"
+  ],
+  "references": [
+    {
+      "title": "Original research note and listening study, first edition",
+      "url": "https://blockchainmd.github.io/chopin-repeat/"
+    },
+    {
+      "title": "Pinned code, design note, data manifest and study package",
+      "url": "https://github.com/BlockchainMD/chopin-repeat/tree/19f0b31ecd4c049a4d1ecfda958e1d947fe6b6e9"
+    },
+    {
+      "title": "Kosta, Bandtlow & Chew (2018). MazurkaBL, TENOR",
+      "url": "https://webspace.maths.qmul.ac.uk/o.bandtlow/publ/12_Kosta_tenor18.pdf"
+    },
+    {
+      "title": "MazurkaBL source data, fixed revision",
+      "url": "https://github.com/katkost/MazurkaBL/tree/00c5b67cc5a1a0d9b7cce401729f2bca666aa6f5"
+    },
+    {
+      "title": "Spiro, Gold & Rink (2010). Pattern distribution in Op. 24 No. 2 · Crossref record",
+      "url": "https://api.crossref.org/works/10.1177/102986491001400202"
+    },
+    {
+      "title": "Sapp (2008). Performance similarity, ISMIR",
+      "url": "https://archives.ismir.net/ismir2008/paper/000240.pdf"
+    },
+    {
+      "title": "Attribution–NonCommercial–ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "ai": "OpenAI’s ChatGPT searched the literature, programmed and ran the analysis, synthesized examples, drafted the source and simulated critical review. Codex adapted the public material, checked the computations described below and performed an internal AI review. The cover illustration was generated with AI. No external peer review is claimed.",
+  "rights": "Adapted and abridged from the first edition under CC BY-NC-SA 4.0. The same license applies to this adaptation, its source tables and synthetic demonstrations. MazurkaBL data by Kosta, Bandtlow and Chew.",
+  "conflicts": "The project initiator also edits this publication. The source record supplies no independent reviewer.",
+  "change": "First Folio edition, adapted from the public study of 20 December 2026.",
+  "authority": "Founder authorized adaptation of the public edition and publication of eligible work on 20 December 2026.",
+  "review": {
+    "mode": "AI-assisted internal review",
+    "decision": "release",
+    "findings": {
+      "Domain specialist": "A forte marks the same offset, but edition and recorded readings may diverge.",
+      "Skeptical reviewer": "A shared contrast cancels. Recording-specific processing does not.",
+      "Statistician": "The 107-position correction leaves the earlier choices unadjusted. The additional three pieces are inconclusive.",
+      "Reproducibility auditor": "Verified source blob IDs and reran study.py, bars.py and audit.py with Python 3.14 and NumPy 2.4.3. Published CSVs matched byte for byte. Optional envelope checks were not rerun.",
+      "Literature investigator": "Prior performance and dynamics studies narrow the claim to this pairing test. Priority remains unestablished.",
+      "Methodological critic": "Log centering removes a common gain. It can couple adjacent bars.",
+      "Editor": "Kept the weak extension beside the selected result and disclosed self-publication.",
+      "General reader": "The examples exaggerate changes. They cannot test audibility."
+    },
+    "unresolved": [
+      "Independent recordings, alignment and perception tests remain outstanding."
+    ]
+  }
+}

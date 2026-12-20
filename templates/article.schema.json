@@ -1,0 +1,330 @@
+{
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{2,69}$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "dek": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "abstract": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "originalDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "role"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "subject": {
+      "enum": [
+        "Mathematics",
+        "Musicology",
+        "Physics",
+        "Computer Science",
+        "Biology and Medicine",
+        "Philosophy",
+        "History",
+        "Linguistics",
+        "Economics",
+        "Interdisciplinary Discoveries"
+      ]
+    },
+    "type": {
+      "enum": [
+        "Original research",
+        "Research note",
+        "Mathematical proof",
+        "Conjecture",
+        "Hypothesis",
+        "Computational experiment",
+        "Replication study",
+        "Negative result",
+        "Correction",
+        "Essay",
+        "Interdisciplinary synthesis",
+        "Response"
+      ]
+    },
+    "status": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "Independently published",
+          "Exploratory",
+          "Internally reviewed by AI",
+          "Computationally reproduced",
+          "Formally verified",
+          "Independently replicated",
+          "Externally peer-reviewed",
+          "Disputed",
+          "Corrected",
+          "Retracted"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 5,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "url"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "change": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "ai": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "conflicts": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "\\S"
+        },
+        "decision": {
+          "enum": [
+            "release",
+            "hold",
+            "reject"
+          ]
+        },
+        "findings": {
+          "type": "object",
+          "properties": {
+            "Domain specialist": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Skeptical reviewer": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Statistician": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Reproducibility auditor": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Literature investigator": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Methodological critic": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "Editor": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            },
+            "General reader": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "Domain specialist",
+            "Skeptical reviewer",
+            "Statistician",
+            "Reproducibility auditor",
+            "Literature investigator",
+            "Methodological critic",
+            "Editor",
+            "General reader"
+          ]
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "\\S"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "decision",
+        "findings",
+        "unresolved"
+      ]
+    },
+    "cover": {
+      "type": "string",
+      "pattern": "^(?:/|media/)[a-zA-Z0-9_-]+\\.(?:webp|jpg|png)$"
+    },
+    "alt": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "\\S"
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 5,
+        "pattern": "\\S"
+      }
+    },
+    "doi": {
+      "type": "string",
+      "pattern": "^10\\.[0-9]{4,9}/[-a-zA-Z0-9._()/]+$"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "version",
+    "title",
+    "dek",
+    "claim",
+    "abstract",
+    "date",
+    "originalDate",
+    "people",
+    "subject",
+    "type",
+    "status",
+    "concepts",
+    "questions",
+    "references",
+    "change",
+    "rights",
+    "ai",
+    "authority",
+    "conflicts",
+    "review"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "about": [
+    "About the Folio",
+    "A finding is most useful when someone else can take it apart.",
+    [
+      [
+        "A place for the interval",
+        "There is an interval between noticing something and knowing whether it will hold. A calculation runs. A passage in a score behaves unexpectedly. A source complicates an accepted account. The Provisional Folio publishes work in that interval, with enough detail for someone else to check it."
+      ],
+      [
+        "Why publish early?",
+        "AI can help a researcher try hundreds of comparisons in an afternoon. That same speed makes a striking coincidence easy to find. We want readers to see the field of attempts behind the selected result, including the failures. A modest claim with a clear test is worth more here than a sweeping one with no way back to its sources."
+      ],
+      [
+        "An independent publication",
+        "Jonathan S. Rouwhorst founded and edits the Folio. The publication is free to read and carries no advertising. We welcome work across the sciences, mathematics, history and the humanities. Each version has a stable address. Substantive objections and corrections belong beside the work."
+      ]
+    ]
+  ],
+  "editor": [
+    "Jonathan S. Rouwhorst",
+    "Founder and Editor · Independent Researcher",
+    [
+      [
+        "An editorial interest",
+        "Jonathan S. Rouwhorst initiated the two musicology projects that open the Folio. One follows a change of emphasis through recordings of Chopin. The other asks how a choice of finale alters the balance between Beethoven’s violins. Both start with a question a listener can understand and end with a calculation a reader can challenge."
+      ],
+      [
+        "Responsibility",
+        "The founder sets publication standards, receives objections and oversees corrections. When the editor initiated a study, we say so. Editorial selection by an interested party carries no independent endorsement. Each article describes the work contributed by people and by AI."
+      ]
+    ]
+  ],
+  "standards": [
+    "Editorial standards",
+    "What a reader should be able to establish from the record.",
+    [
+      [
+        "What earns publication",
+        "A contribution needs a precise question, inspectable evidence, an explanation of its limits and a person responsible for it. A careful replication, correction or negative result can merit a place here. Describe the closest prior work and the narrow difference. An unsuccessful search cannot establish priority."
+      ],
+      [
+        "Human accountability",
+        "Identify who conceived, collected, computed, wrote and approved. Obtain consent for every credit and keep an approval record. Name an accountable human editor or author. Disclose funding, financial and personal interests, self-publication and AI assistance. Hold work when rights, responsibility or evidence are unclear."
+      ],
+      [
+        "Inference",
+        "State the unit of analysis, exclusions, missing data, search space, uncertainty, dependence and multiple comparisons. Distinguish planned tests from searches performed after seeing the data. Supply negative checks. A descriptive count needs a definition and a denominator. A proof needs hypotheses and a complete argument."
+      ],
+      [
+        "People, safety and rights",
+        "Document consent, ethics review or an applicable exemption where required. Keep identifiable and sensitive data out of public files. Cite original creators, preserve license conditions and clear rights before publication. Send a minimal, private notice of a sensitive issue. Withhold dangerous details, coordinate responsible disclosure with affected parties and seek qualified review before release."
+      ],
+      [
+        "Reading the labels",
+        "Labels apply independently. Their scope and evidence must be documented. Independently published describes the venue. Exploratory marks a question or comparison developed through observation. Internally reviewed by AI means simulated criticism. Computationally reproduced means specified calculations ran again on stated inputs."
+      ],
+      [
+        "Stronger checks",
+        "Formally verified requires an inspectable machine-checked statement and proof under stated assumptions. Independently replicated requires evidence from a separate investigation. Externally peer-reviewed requires documented assessment by qualified humans outside the work. None follows from an AI review or rerun."
+      ],
+      [
+        "Changes in standing",
+        "Disputed signals a material unresolved challenge. Corrected identifies a revised finding or record. Retracted withdraws reliance on the conclusion. Check the latest version and the reason for any change."
+      ]
+    ]
+  ],
+  "methodology": [
+    "Research methodology",
+    "Start with the question that could prove the finding wrong.",
+    [
+      [
+        "Before looking",
+        "Write down the target, comparison and stopping rule. Record what was already known. Preserve time-stamped plans, including departures from them. Call an internal plan what it is. Preregistration requires a verifiable record."
+      ],
+      [
+        "Follow the evidence",
+        "Pin data and code versions. Define every transformation, exclusion and unit. For historical material, preserve the chain from archive to transcription. For a mathematical argument, test boundary cases and separate established lemmas from conjectures."
+      ],
+      [
+        "Try to break it",
+        "Recalculate by another route. Vary reasonable assumptions, retain failed controls and check which observations drive the result. Distinguish a rerun from new data. List what would change the conclusion and who could test it next."
+      ],
+      [
+        "Leave a path back",
+        "Publish an environment, commands, expected outputs and known exceptions. When underlying data cannot be redistributed, explain how a qualified reader may obtain access. State exactly which checks remain blocked."
+      ]
+    ]
+  ],
+  "ai": [
+    "AI transparency",
+    "Readers should know who did the work and who answers for it.",
+    [
+      [
+        "Roles, not a blanket disclaimer",
+        "Each note identifies material AI contributions to search, design, coding, analysis, writing, illustration and internal criticism. Tools cannot approve a manuscript, consent to authorship or accept responsibility for errors. The human publication decision must be documented."
+      ],
+      [
+        "Limits of simulated criticism",
+        "An AI can inspect the same claim from several perspectives and still repeat a common mistake. We label these exercises as internal. Independent replication needs separate evidence. External peer review needs human reviewers and a documented process."
+      ],
+      [
+        "A checkable record",
+        "Citations must lead to actual sources. Results must lead to calculations or observations. Readers can request clarification or identify omissions through the Exchange. The published site makes no calls to a generative model."
+      ]
+    ]
+  ],
+  "corrections": [
+    "Corrections and retractions",
+    "A change in the evidence should leave a visible trace.",
+    [
+      [
+        "Report an error",
+        "Use the Exchange and choose Error. Include the article version, exact passage or data row, the expected result and a way to reproduce the discrepancy. For privacy or safety concerns, send only a short description under Private disclosure."
+      ],
+      [
+        "How we respond",
+        "The editor checks the cited record, seeks an explanation and records the outcome. A material unresolved concern can earn a disputed label while review continues. Corrections receive a new version with the reason, affected conclusions and date. We link substantial responses with consent."
+      ],
+      [
+        "When reliance is unsafe",
+        "If the central finding is unreliable, we publish a retraction notice at the stable address and flag earlier versions. Personal information, unauthorized material or unsafe details may require controlled removal. We explain any gap we can safely describe."
+      ]
+    ]
+  ],
+  "submissions": [
+    "Submission guidelines",
+    "Send the smallest complete argument that lets us evaluate the claim.",
+    [
+      [
+        "A first approach",
+        "Choose Submission in the Exchange. Describe one finding, why it matters, the closest prior work and the strongest objection. Include a stable public source link if available, the responsible person’s name, a reply route, conflicts and material uses of AI. Do not send private manuscripts or personal data through the form."
+      ],
+      [
+        "For consideration",
+        "We need methods, uncertainties, rights, ethics documentation where relevant, and enough material for a meaningful check. State which results were exploratory. Indicate a precise falsifier and provide runnable instructions where appropriate. We may request a safer route for restricted material."
+      ],
+      [
+        "What follows",
+        "An editor screens for scope, evidence, originality, clarity and harm. No fee is charged. Sending a proposal gives permission to evaluate it privately. Publication requires agreement on text, credit and rights. Acceptance and response times are not guaranteed."
+      ]
+    ]
+  ],
+  "collaboration": [
+    "Collaboration",
+    "A useful collaboration can begin with a single disputed assumption.",
+    [
+      [
+        "Choose a point of contact",
+        "Pick a question on the Research Frontier or propose a related result from another field. Name the article, the comparison you can make and the resource or expertise you would need. Define what would count as disagreement."
+      ],
+      [
+        "Independent work",
+        "For a replication, record your plan before seeing the target output wherever possible. Identify any shared data, software, authors or incentives. Report failures and ambiguous results on the same terms as confirmations. Agree on attribution, consent and release rights before exchanging material."
+      ]
+    ]
+  ],
+  "contact": [
+    "Contact",
+    "Editorial correspondence goes to the founder and editor.",
+    [
+      [
+        "Reach the editor",
+        "Use Contact in the Exchange for general inquiries, rights requests, accessibility issues and requests to remove correspondence. Include a reply address only if you want a response. Mention the article and version when relevant."
+      ],
+      [
+        "Sensitive matters",
+        "Choose Private disclosure and describe the nature of the issue without including identifying information, confidential evidence, credentials or actionable details. Request a suitable follow-up channel."
+      ]
+    ]
+  ],
+  "privacy": [
+    "Privacy",
+    "Read without creating an account.",
+    [
+      [
+        "On the reading site",
+        "The Folio has no advertising pixels or third-party analytics. Fonts, illustrations and listening examples are served with the site. Your reading theme is stored in this browser. Google Firebase processes hosting requests, which may include IP addresses and technical logs. External links take you to services with their own policies."
+      ],
+      [
+        "When you write",
+        "Submitting a form sends its fields and a submission time to a private Google Firestore collection in the United States. The editor uses these for review, replies and abuse prevention. Public visitors cannot browse the inbox. Leave the credit and reply fields blank to omit these details. This is not a confidential document service."
+      ],
+      [
+        "Retention and choice",
+        "We aim to clear declined and closed correspondence within 90 days of resolution. Necessary consent records, ongoing disputes and published responses may be retained with the editorial record. Use Contact to request access, correction or deletion. Public versions and independently saved copies may persist. We do not sell correspondence or send it to AI tools for review without separate permission."
+      ]
+    ]
+  ],
+  "licensing": [
+    "Licensing",
+    "Follow the rights statement attached to the material you use.",
+    [
+      [
+        "Text and research",
+        "The publication does not impose a blanket license on contributed research. Where a specific license is given, credit the creators, link to the license, identify changes and respect all conditions. Other material remains with its rights holders. Contact the editor for permission when needed."
+      ],
+      [
+        "Data, music and software",
+        "A composition, an edition, an encoding and a recording can have different rights. The listening examples in the first two notes are synthesized. Source repositories, supplements and typefaces carry their own terms. Public access alone grants no additional license."
+      ],
+      [
+        "Attribution",
+        "Give the title, identified contributors and roles, edition date, version and permanent link. Identify the original study separately when citing an adaptation."
+      ]
+    ]
+  ]
+}

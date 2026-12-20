@@ -1,0 +1,27 @@
+{
+  "headers": [
+    {
+      "glob": "**",
+      "headers": {
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Cache-Control": "public, max-age=0, must-revalidate"
+      }
+    },
+    {
+      "glob": "**/*.@(woff2|webp|jpg|png|mp3)",
+      "headers": {
+        "Cache-Control": "public, max-age=86400"
+      }
+    },
+    {
+      "glob": "**/*.@(bib|ris|zip|py|r|csv|tsv|musicxml|abc|mid)",
+      "headers": {
+        "Content-Disposition": "attachment"
+      }
+    }
+  ]
+}

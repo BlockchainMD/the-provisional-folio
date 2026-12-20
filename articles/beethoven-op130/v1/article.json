@@ -1,0 +1,83 @@
+{
+  "slug": "beethoven-op130",
+  "version": 1,
+  "date": "2026-12-20",
+  "originalDate": "2026-12-20",
+  "title": "Who carries the motion in Beethoven’s two finales?",
+  "dek": "Swap the finale of a string quartet and the balance between the violins reverses. The viola tells us where to listen.",
+  "claim": "Counting written starts across Op. 130 gives the second violin a lead of 321 with the Große Fuge and the first violin a lead of 432 with the later Allegro.",
+  "people": [
+    {
+      "name": "Jonathan S. Rouwhorst",
+      "role": "Project initiator and founding editor"
+    }
+  ],
+  "subject": "Musicology",
+  "type": "Research note",
+  "status": [
+    "Independently published",
+    "Exploratory",
+    "Internally reviewed by AI",
+    "Computationally reproduced"
+  ],
+  "cover": "/beethoven.webp",
+  "alt": "Two violin scrolls face one another against a teal sky.",
+  "abstract": "We count player onsets in two constructions of Beethoven’s B-flat quartet, using digital scores. At positions where just one violin starts and the viola does not, the first violin takes 41.1% of those starts in the fugue and 86.3% in the Allegro. Restricting the comparison to 2/4 preserves this shift. The counts describe the score and cannot identify the perceived melody.",
+  "questions": [
+    "Would independent editions preserve the size of the shift after all shorthand is expanded?",
+    "When the first violin moves below the second, which line do listeners follow?"
+  ],
+  "concepts": [
+    "Musical repetition",
+    "Measurement and perception",
+    "Score encoding"
+  ],
+  "references": [
+    {
+      "title": "First public edition, analysis and replication archive",
+      "url": "https://github.com/BlockchainMD/beethoven-op130/tree/2438fdef42ac36ed2444ce6feefb4beae35840cf"
+    },
+    {
+      "title": "Stroud (2019). Notation and Performance in Beethoven’s Late String Quartets · Cambridge thesis PDF",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/c409333e-edb0-455c-943b-10e730446708/content"
+    },
+    {
+      "title": "Ross (2019). The Power of Allusion",
+      "url": "https://riviste.paviauniversitypress.it/index.php/phi/article/download/2016/2149"
+    },
+    {
+      "title": "OpenScore String Quartet Corpus",
+      "url": "https://github.com/OpenScore/StringQuartets"
+    },
+    {
+      "title": "Neuwirth et al. (2018). Annotated Beethoven Corpus",
+      "url": "https://github.com/DCMLab/ABC"
+    },
+    {
+      "title": "Attribution–NonCommercial–ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "ai": "AI assistants searched the literature, designed and ran the analysis, wrote the source manuscript and code, and simulated critical review. Codex adapted the public material, checked the computations described below and performed an internal AI review. The cover illustration was generated with AI. No external peer review is claimed.",
+  "rights": "Adapted with the project initiator’s permission. OpenScore excerpts and underlying scores are CC0. ABC-derived material remains CC BY-NC-SA 4.0, credited to Neuwirth, Harasim, Moss and Rohrmeier. See the original package for separate music21 provenance. Other rights reserved.",
+  "conflicts": "The project initiator also edits this publication. The source record supplies no independent reviewer.",
+  "change": "First Folio edition, adapted from the public study of 20 December 2026.",
+  "authority": "Founder authorized adaptation of the public edition and publication of eligible work on 20 December 2026.",
+  "review": {
+    "mode": "AI-assisted internal review",
+    "decision": "release",
+    "findings": {
+      "Domain specialist": "Starts and sounding pitches give different weights to chords.",
+      "Skeptical reviewer": "Following written repeats changes totals. The reversal survives the supplied scenarios.",
+      "Statistician": "The contrasts are descriptive. A sequence of notes is not an independent sample.",
+      "Reproducibility auditor": "Reran analyze, checks, review, notation, allocation, benchmark and verify on the distributed reduced data. Checks passed. Full score re-extraction remains outstanding.",
+      "Literature investigator": "Stroud and Ross supply prior context. No first-discovery claim.",
+      "Methodological critic": "The viola split emerged during exploration. The apparent equality with viola changes under meter restriction.",
+      "Editor": "Retained the local failure under shorthand expansion and disclosed self-publication.",
+      "General reader": "A moving part need not be the melody. The clips use synthesis."
+    },
+    "unresolved": [
+      "Edition dependence, shorthand interpretation and listener perception remain open."
+    ]
+  }
+}

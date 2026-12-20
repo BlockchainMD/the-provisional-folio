@@ -1,0 +1,15 @@
+{
+  "mode": "AI-assisted internal review",
+  "decision": "hold",
+  "findings": {
+    "Domain specialist": "",
+    "Skeptical reviewer": "",
+    "Statistician": "",
+    "Reproducibility auditor": "",
+    "Literature investigator": "",
+    "Methodological critic": "",
+    "Editor": "",
+    "General reader": ""
+  },
+  "unresolved": []
+}

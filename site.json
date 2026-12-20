@@ -1,0 +1,57 @@
+{
+  "name": "The Provisional Folio",
+  "tagline": "Independent discoveries. Open to scrutiny.",
+  "origin": "https://provisionalfolio.web.app",
+  "repo": "https://github.com/BlockchainMD/the-provisional-folio",
+  "project": "the-provisional-record",
+  "site": "provisionalfolio",
+  "editor": "Jonathan S. Rouwhorst",
+  "subjects": [
+    "Mathematics",
+    "Musicology",
+    "Physics",
+    "Computer Science",
+    "Biology and Medicine",
+    "Philosophy",
+    "History",
+    "Linguistics",
+    "Economics",
+    "Interdisciplinary Discoveries"
+  ],
+  "types": [
+    "Original research",
+    "Research note",
+    "Mathematical proof",
+    "Conjecture",
+    "Hypothesis",
+    "Computational experiment",
+    "Replication study",
+    "Negative result",
+    "Correction",
+    "Essay",
+    "Interdisciplinary synthesis",
+    "Response"
+  ],
+  "statuses": [
+    "Independently published",
+    "Exploratory",
+    "Internally reviewed by AI",
+    "Computationally reproduced",
+    "Formally verified",
+    "Independently replicated",
+    "Externally peer-reviewed",
+    "Disputed",
+    "Corrected",
+    "Retracted"
+  ],
+  "roles": [
+    "Domain specialist",
+    "Skeptical reviewer",
+    "Statistician",
+    "Reproducibility auditor",
+    "Literature investigator",
+    "Methodological critic",
+    "Editor",
+    "General reader"
+  ]
+}

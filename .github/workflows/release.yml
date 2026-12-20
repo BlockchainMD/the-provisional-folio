@@ -1,0 +1,38 @@
+name: Publish Folio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: firebase-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'BlockchainMD/the-provisional-folio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+      - name: Reject rewrites of released research
+        env:
+          BASE: ${{ github.event.before }}
+        run: |
+          if [[ -n "$BASE" && ! "$BASE" =~ ^0+$ ]]; then
+            git diff --exit-code --diff-filter=DMRT "$BASE" HEAD -- articles/
+          fi
+      - run: npm ci --ignore-scripts --no-fund --no-audit
+      - run: npm test
+      - run: npm run build
+      - run: npm run check
+      - run: node tests/layout.mjs
+      - run: python3 scripts/deploy.py
+

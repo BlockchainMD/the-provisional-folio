@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Editorial desk · The Provisional Folio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/math.css" />
+    <link rel="icon" href="/mark.svg" />
+    <style>
+      body {
+        padding: 2rem 4%;
+      }
+      h1 {
+        font-size: 42px;
+        margin: 10px 0;
+      }
+      h2 {
+        font-size: 26px;
+        margin: 18px 0;
+      }
+      button,
+      select {
+        width: auto;
+        padding: 9px 12px;
+        border: 1px solid var(--line);
+        font: 14px var(--sans);
+        margin: 5px 0;
+      }
+      textarea {
+        font: 14px/1.6 monospace;
+      }
+      #cols {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 4%;
+      }
+      #preview {
+        padding: 18px 0;
+      }
+      #preview a {
+        pointer-events: none;
+      }
+      #status {
+        position: sticky;
+        top: 0;
+        padding: 9px;
+        background: var(--wash);
+        font: 15px var(--sans);
+        z-index: 10;
+      }
+      pre {
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+      #metadata {
+        height: 42vh;
+      }
+      #manuscript {
+        height: 65vh;
+      }
+      #preview {
+        max-height: 118vh;
+        overflow: auto;
+      }
+      #preview h1 {
+        font-size: 38px;
+      }
+      @media (max-width: 800px) {
+        #cols {
+          display: block;
+        }
+      }
+    </style>
+    <script src="/abc.js" defer></script>
+    <script src="/blocks.js" defer></script>
+    <script defer src="/desk.js"></script>
+  </head>
+  <body>
+    <div class="eyebrow">The Provisional Folio</div>
+    <h1>Editorial desk</h1>
+    <p role="status" id="status">
+      Open the private launcher to verify your Google account.
+    </p>
+    <div id="desk" hidden>
+      <button id="new">New draft</button>
+      <select id="drafts" aria-label="Drafts"></select>
+      <button id="load">Open draft</button>
+      <select id="editions" aria-label="Articles"></select>
+      <button id="revise">Start revision</button>
+      <button id="inbox">Letters</button> <button id="backup">Back up</button>
+      <section id="letters"></section>
+      <div id="editing" hidden>
+        <h2 id="name"></h2>
+        <button id="save" class="solid">Save privately</button>
+        <button id="validate">Validate</button>
+        <button id="schedule">Schedule</button>
+        <button id="publish">Publish edition</button>
+        <div id="cols">
+          <div>
+            <label
+              >Article metadata &amp; review<textarea
+                id="metadata"
+                spellcheck="false"
+              ></textarea></label
+            ><label>Markdown<textarea id="manuscript"></textarea></label
+            ><label
+              >Add media or data, up to 25 MB<input type="file" id="upload"
+            /></label>
+            <div id="media"></div>
+          </div>
+          <div>
+            <h2>Live preview</h2>
+            <div class="prose" id="preview"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

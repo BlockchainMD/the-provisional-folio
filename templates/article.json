@@ -1,0 +1,50 @@
+{
+  "slug": "",
+  "version": 1,
+  "date": "",
+  "originalDate": "",
+  "title": "",
+  "dek": "",
+  "claim": "",
+  "people": [
+    {
+      "name": "Jonathan S. Rouwhorst",
+      "role": ""
+    }
+  ],
+  "subject": "Mathematics",
+  "type": "Research note",
+  "status": [
+    "Independently published",
+    "Exploratory"
+  ],
+  "abstract": "",
+  "questions": [],
+  "concepts": [],
+  "references": [
+    {
+      "title": "",
+      "url": ""
+    }
+  ],
+  "ai": "",
+  "rights": "",
+  "conflicts": "",
+  "change": "",
+  "authority": "",
+  "review": {
+    "mode": "AI-assisted internal review",
+    "decision": "hold",
+    "findings": {
+      "Domain specialist": "",
+      "Skeptical reviewer": "",
+      "Statistician": "",
+      "Reproducibility auditor": "",
+      "Literature investigator": "",
+      "Methodological critic": "",
+      "Editor": "",
+      "General reader": ""
+    },
+    "unresolved": []
+  }
+}

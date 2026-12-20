@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  // One new letter per 20-second window, across the entire site.
+  match /letters/{slot} {
+   function plain(s,n) {return s is string && s.size() <= n;}
+   allow create: if slot == string(int(request.time.toMillis() / 20000))
+    && request.resource.data.keys().hasOnly(['kind','article','message','credit','reply','consent'])
+    && request.resource.data.kind in ['Criticism','Error','Alternative explanation','Replication','Evidence','Research direction','Related discovery','Open question','Response','Collaboration','Submission','Contact','Private disclosure']
+    && plain(request.resource.data.article,120)
+    && plain(request.resource.data.message,4000)
+    && request.resource.data.message.size() >= 30
+    && plain(request.resource.data.credit,90)
+    && plain(request.resource.data.reply,160)
+    && request.resource.data.consent is bool;
+  }
+ }
+}
